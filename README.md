@@ -97,6 +97,7 @@ Swarm previously only supported local volumes, NFS, and a limited set of Docker 
 - [GlusterFS](https://www.gluster.org/) - GlusterFS is a scale-out network-attached storage file system.
 - [Ceph](https://ceph.io/) - Ceph is a distributed object, block, and file storage platform. **Do you want Ceph CSI support? [Upvote this issue](https://github.com/ceph/ceph-csi/issues/3769)**
 - [Docker Volume plugin for RBD (Ceph)](https://github.com/wetopi/docker-volume-rbd) - Docker Engine managed plugin to for RBD Ceph volumes.
+- [docker-volume-rbd](https://github.com/cdalvaro/docker-volume-rbd) - Ceph RBD volume plugin built for Swarm. Volumes follow their task between nodes and the kernel's exclusive lock keeps them from being mounted by two nodes at once. By [@cdalvaro](https://github.com/cdalvaro).
 - [juicefs](https://github.com/juicedata/juicefs) - JuiceFS is a distributed POSIX file system built on top of S3. It has a maintained [Docker plugin](https://github.com/juicedata/docker-volume-juicefs).
 - [Portworx](https://docs.portworx.com/install-portworx/install-with-other/docker/swarm/) - Portworx is a container-native storage solution. It [supports Swarm installs](https://docs.portworx.com/install-portworx/install-with-other/docker/swarm/). Free for up to three nodes.
 - [NetApp Trident](https://github.com/NetApp/trident) - A NetApp storage driver that has been known to work with Docker Engine and Swarm in the past. CSI Swarm support [has been requested](https://github.com/NetApp/trident/issues/804).
